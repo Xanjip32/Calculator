@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="main.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="calculator-card">
+        <header class="calculator-header">
+          <h1>Calculator</h1>
+        </header>
+
+        <div class="calculator" aria-label="Calculator">
+          <div id="display" aria-live="polite">0</div>
+          <div class="buttons">
+            <button type="button">7</button>
+            <button type="button">8</button>
+            <button type="button">9</button>
+            <button type="button" class="operator">/</button>
+            <button type="button">4</button>
+            <button type="button">5</button>
+            <button type="button">6</button>
+            <button type="button" class="operator">*</button>
+            <button type="button">1</button>
+            <button type="button">2</button>
+            <button type="button">3</button>
+            <button type="button" class="operator">-</button>
+            <button type="button">0</button>
+            <button type="button">.</button>
+            <button type="button" class="equals">=</button>
+            <button type="button" class="operator">+</button>
+            <button type="button" id="clear" class="action">C</button>
+            <button type="button" id="backspace" class="action">⌫</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
